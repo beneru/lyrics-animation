@@ -1,0 +1,6 @@
+[
+ {"title": 1, "text": "^P~PER L|GHTS", "pal": "red", "in": 0.5, "out": 3.5},
+ {"text": "Paper lights along the lane,", "pal": "yellow", "in": 4.0, "out": 6.7},
+ {"text": "Little drums of evening rain,", "pal": "yellow", "in": 7.0, "out": 9.7},
+ {"text": "Sing it once and sing again.", "pal": "yellow", "in": 10.0, "out": 12.7}
+]

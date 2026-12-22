@@ -1,0 +1,10 @@
+{
+  "name": "lyrics-animation",
+  "private": true,
+  "description": "Hand-drawn glowing lyric videos to overlay on footage",
+  "scripts": {
+    "setup": "playwright-core install chromium-headless-shell",
+    "example": "node scripts/render.cjs --timing example/timing.json --out example.mp4"
+  },
+  "dependencies": { "playwright-core": "1.64.1" }
+}
